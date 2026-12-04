@@ -37,7 +37,6 @@ Route params are asynchronous in Next.js 16, so we await them before reading val
 
 **Why must `error.tsx` start with `"use client"`?**
 Error boundaries need client-side React behavior, including the interactive Try again button, so the file must be a Client Component.
-
 You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
 ## Deploy on Vercel
