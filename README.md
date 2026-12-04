@@ -27,6 +27,17 @@ To learn more about Next.js, take a look at the following resources:
 - [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
 - [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
 
+## Class Answers
+
+**Why do we `await params` in Next.js 16?**
+Route params are asynchronous in Next.js 16, so we await them before reading values such as the slug.
+
+**When does `loading.tsx` show, and when does `error.tsx` show?**
+`loading.tsx` appears while a route is waiting to render. `error.tsx` appears when an uncaught error happens in that route segment or one of its children.
+
+**Why must `error.tsx` start with `"use client"`?**
+Error boundaries need client-side React behavior, including the interactive Try again button, so the file must be a Client Component.
+
 You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
 ## Deploy on Vercel
