@@ -44,3 +44,9 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## Searchable Projects Lab
+
+1. `ProjectSearch` and `FavoriteButton` are Client Components because typing into the search field and saving a favorite need browser-side state and interaction. The project list and project detail pages stay Server Components.
+2. The `/projects` page does not need client-side state or browser APIs; it can render the project data on the server and send only the interactive search component to the browser.
+3. The server page imports the project array and passes it to `ProjectSearch` as a prop. The array contains plain serializable project data, not functions, so the client component can filter it and create links to each project page.

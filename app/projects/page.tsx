@@ -1,4 +1,4 @@
-import Link from "next/link";
+import ProjectSearch from "@/components/ProjectSearch";
 import { projects } from "@/lib/projects";
 
 export default function ProjectsPage() {
@@ -7,14 +7,7 @@ export default function ProjectsPage() {
       <h1>My Projects</h1>
       <p>Here are a few projects I have worked on or planned.</p>
 
-      <ul>
-        {projects.map((project) => (
-          <li key={project.slug}>
-            <Link href={`/projects/${project.slug}`}>{project.name}</Link>
-            <p>{project.description}</p>
-          </li>
-        ))}
-      </ul>
+      <ProjectSearch projects={projects} />
     </main>
   );
 }
